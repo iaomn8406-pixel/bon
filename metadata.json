@@ -1,0 +1,6 @@
+{
+  "name": "OAT & EMBER — Pour in Spirals",
+  "description": "A fictional specialty coffee roastery experience featuring an amber drop splash, scroll-scrubbed chroma-keyed espresso film with 3D vortex tags, and an interactive 3D ring carousel of six single-origin coffee bags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
